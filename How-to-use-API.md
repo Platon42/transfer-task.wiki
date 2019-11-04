@@ -14,7 +14,7 @@ Method for adding our client (**/client/add**)
 ```
 **Rules:**
 
-Client account number must start with 101 for defining our client for creating transactions and controlling balances.
+Client account number must start **with 101** for defining our client for creating transactions and controlling balances.
 
 Method for adding client account (**/client/account/add**)
 
