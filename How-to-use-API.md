@@ -1,7 +1,7 @@
 ### Transfer app supported methods:
 
 
-Method for adding our client (**/client/add**)
+Method for adding client (**/client/add**)
 
 ```json
 {
@@ -12,11 +12,16 @@ Method for adding our client (**/client/add**)
   "birthday": "1992-08-14"
 }
 ```
-**Rules:**
 
-Client account number must start **with 101** for defining our client for creating transactions and controlling balances.
+***
 
 Method for adding client account (**/client/account/add**)
+
+**Rules:**
+
+The client account number must start **with 101** for defining our client for creating transactions and controlling balances.
+
+This rule needed for separate transfer transactions between "beneficiary as a client" and "pure beneficiary" from other banks/services/etc..
 
 ```json
 {
@@ -29,6 +34,8 @@ Method for adding client account (**/client/account/add**)
   "account_no": 1015454
 }
 ```
+
+
 Method for adding beneficiary (**/beneficiary/add**)
 
 ```json
@@ -40,6 +47,8 @@ Method for adding beneficiary (**/beneficiary/add**)
   "postcode": "1111000"
 }
 ```
+
+***
 
 Method for adding account beneficiary (**/beneficiary/account/add**)
 
@@ -69,6 +78,8 @@ Method for refill client account (**/transaction/refill**)
 }
 ```
 
+***
+
 Method for transfer money between client and beneficiary accounts (**/transaction/transfer**)
 
 ```json
@@ -80,8 +91,10 @@ Method for transfer money between client and beneficiary accounts (**/transactio
 }
 ```
 
+***
+
 Method for getting info (**/client/account/transaction/details/:account_no**)
 
 where account_no is a client account number
 
-
+***
