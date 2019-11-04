@@ -14,7 +14,7 @@ Method for adding our client (**/client/add**)
 ```
 **Rules:**
 
-Client account number must be start with **101**, for define transfer transaction and controlling balances 
+Client account number must start with 101 for defining our client for creating transactions and controlling balances.
 
 Method for adding client account (**/client/account/add**)
 
@@ -31,12 +31,6 @@ Method for adding client account (**/client/account/add**)
 ```
 Method for adding beneficiary (**/beneficiary/add**)
 
-**Rules:**
-
-If Beneficiary our client, 
-he must be add through api, and account number must be same than client account
-
-
 ```json
 {
   "name": "1st beneficiary",
@@ -48,6 +42,11 @@ he must be add through api, and account number must be same than client account
 ```
 
 Method for adding account beneficiary (**/beneficiary/account/add**)
+
+**Rules:**
+
+If beneficiary our client, 
+he must be added through Beneficiary method, and their account number must be the same as their client account number
 
 ```json
 {
