@@ -82,6 +82,6 @@ Method for transfer money between client and beneficiary accounts (**/transactio
 
 Method for getting info (**/client/account/transaction/details/:account_no**)
 
-where account_no is client account number
+where account_no is a client account number
 
 
