@@ -30,4 +30,4 @@ service responded with invalidating message with invalidation exception.
 }
 ```
 
-Schemas located at the schema root folder.
+Schemas located at the "schema" project root folder.
