@@ -17,12 +17,6 @@ Method for adding client (**/client/add**)
 
 Method for adding client account (**/client/account/add**)
 
-**Rules:**
-
-The client account number must start **with 101** for defining our client for creating transactions and controlling balances.
-
-This rule needed for separate transfer transactions between "beneficiary as a client" and "pure beneficiary" from other banks/services/etc..
-
 ```json
 {
   "client_param": {
@@ -34,7 +28,13 @@ This rule needed for separate transfer transactions between "beneficiary as a cl
   "account_no": 1015454
 }
 ```
+**Rules:**
 
+The client account number must start **with 101** for defining our client for creating transactions and controlling balances.
+
+This rule needed for separate transfer transactions between "beneficiary as a client" and "pure beneficiary" from other banks/services/etc..
+
+***
 
 Method for adding beneficiary (**/beneficiary/add**)
 
@@ -52,11 +52,6 @@ Method for adding beneficiary (**/beneficiary/add**)
 
 Method for adding account beneficiary (**/beneficiary/account/add**)
 
-**Rules:**
-
-If beneficiary our client, 
-he must be added through Beneficiary method, and their account number must be the same as their client account number
-
 ```json
 {
   "beneficiary_param": {
@@ -67,6 +62,15 @@ he must be added through Beneficiary method, and their account number must be th
   "account_no": 1021145
 }
 ```
+
+**Rules:**
+
+If beneficiary our client, 
+he must be added through Beneficiary method, and their account number must be the same as their client account number
+
+
+***
+
 
 Method for refill client account (**/transaction/refill**)
 
@@ -93,8 +97,11 @@ Method for transfer money between client and beneficiary accounts (**/transactio
 
 ***
 
-Method for getting info (**/client/account/transaction/details/:account_no**)
+Method for getting transaction info (**/client/account/transaction/details/:account_no**)
 
-where account_no is a client account number
+
+Account_no is a client account number
 
 ***
+
+All methods is POST, except transaction info - GET
