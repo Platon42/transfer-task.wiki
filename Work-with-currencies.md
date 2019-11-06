@@ -26,14 +26,6 @@ API supports transaction with difference currency
 * Refill client balance, if beneficiary is a our client (EUR + EUR)
 * Response TRANSFER_COMPLETED, otherwise ERROR_OCCURED
 
-### 2 Scenario
-
-* Change currency (RUB->USD)
-* Check and Withdraw funds, otherwise response INSUFFICIENT_FUNDS (USD->USD)
-* Change currency (USD->EUR)
-* Refill client balance, if beneficiary is a our client (EUR + EUR)
-* Response TRANSFER_COMPLETED, otherwise ERROR_OCCURED
-
 ### 3 Scenario
 
 * Change currency (USD->RUB)
