@@ -1,4 +1,2 @@
 ## Current model:
-![](https://cdn1.imggmi.com/uploads/2019/11/4/b778a03ba67eb8dab208bc23764ae582-full.png)
-
-
+![](https://cloud.mercy.digital/index.php/apps/files_sharing/ajax/publicpreview.php?x=2740&y=928&a=true&file=transfer.png&t=Yd1IJHbxfJXci4h&scalingup=0)
